@@ -206,18 +206,17 @@ class Avi:
 ---
 
 ## 📋 Table of Contents
-1. [1 ](#topic-1--git-init-add-commit)
-2. [Topic 2 — Push to GitHub](#topic-2--push-to-github)
-3. [Topic 3 — Branches and Merge](#topic-3--branches-and-merge)
-4. [Topic 4 — Pull Request and Merge Conflict](#topic-4--pull-request-and-merge-conflict)
-5. [Topic 5 — GitHub Actions](#topic-5--github-actions)
-6. [Topic 6 — CI/CD Pipeline](#topic-6--cicd-pipeline)
-7. [Topic 7 — Automated Testing](#topic-7--automated-testing)
-8. [Topic 8 — Dockerfile and Docker Image](#topic-8--dockerfile-and-docker-image)
-9. [Topic 9 — Docker Compose](#topic-9--docker-compose)
-10. [Topic 10 — Ansible Playbook](#topic-10--ansible-playbook)
-11. [Quick Reference](#-quick-reference---all-commands)
-12. [Viva Questions](#-viva-questions---all-topics)
+1. [1 .html](#topic-1--git-init-add-commit)
+2. [ 2 .node js ](#topic-2--push-to-github)
+3. [ 3 .react ](#topic-3--branches-and-merge)
+4. [ 4 .next ](#topic-4--pull-request-and-merge-conflict)
+5. [ 5 .cpp](#topic-5--github-actions)
+6. [ 6 .db ](#topic-6--cicd-pipeline)
+7. [ 7 warehouse ](#topic-7--automated-testing)
+8. [ 8 .css ](#topic-8--dockerfile-and-docker-image)
+9. [ 9 .hashing](#topic-9--docker-compose)
+10. [ 10 greedy method](#topic-10--ansible-playbook)
+
 
 ---
 
