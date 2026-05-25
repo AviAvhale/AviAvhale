@@ -206,7 +206,7 @@ class Avi:
 ---
 
 ## 📋 Table of Contents
-1. [Topic 1 — Git Init, Add, Commit](#topic-1--git-init-add-commit)
+1. [1 ](#topic-1--git-init-add-commit)
 2. [Topic 2 — Push to GitHub](#topic-2--push-to-github)
 3. [Topic 3 — Branches and Merge](#topic-3--branches-and-merge)
 4. [Topic 4 — Pull Request and Merge Conflict](#topic-4--pull-request-and-merge-conflict)
