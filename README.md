@@ -20,7 +20,7 @@
 name     : Avinash G Avhale
 alias    : Avi
 role     : Full-Stack Developer & SaaS Builder
-college  : SAKEC Mumbai — BTech CE, Sem 6
+college  : SAKEC Mumbai — BTech CE, Sem 7
 origin   : Aurangabad (Ch. Sambhajinagar)
 location : Mumbai, India
 status   : Building 3 products simultaneously
